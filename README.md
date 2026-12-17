@@ -22,6 +22,8 @@ zen-site/
 ├── js/main.js          ← all animations + form submission
 ├── favicon.svg         ← the enso Z mark
 ├── _headers            ← Cloudflare Pages security + caching headers
+├── .assetsignore       ← files Cloudflare must not publish (.git, this README)
+├── wrangler.jsonc      ← Cloudflare Workers settings (worker name, folder to publish)
 └── README.md           ← you are here
 ```
 

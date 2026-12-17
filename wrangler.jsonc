@@ -1,0 +1,16 @@
+// Cloudflare Workers settings. Same values Cloudflare generated on its
+// first build; kept here so every build (main and branches) uses them.
+// .assetsignore lists the files that must not be published.
+{
+  "name": "zen",
+  "compatibility_date": "2026-06-24",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
