@@ -1,0 +1,13 @@
+# Files Cloudflare must not publish.
+# The site is served from the repo's top folder, so without this
+# the hidden .git folder and these notes would be public.
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+README.md
+.wrangler
+.dev.vars*
+.env*
